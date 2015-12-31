@@ -3,8 +3,7 @@ BPBible will read books as distributed by the SWORD project. This page details h
 
 # Details
 The main download point for books is at http://www.crosswire.org/sword/modules/index.jsp.
-When you download books, it is best to download the raw zip version (though
-the others will work).
+You should end up with a zip file.
 
 Now do one of the following:
   1. Drag the zip file onto BPBible.
