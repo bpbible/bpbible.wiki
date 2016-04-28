@@ -7,8 +7,8 @@ This page shows a number of screenshots of significant features of BPBible that 
 ### Book Installation
 ![Book Installation](https://github.com/bpbible/bpbible/wiki/screenshots/book_installation_window.png)
  
-### Book Selector Dropdown
-![BPBible Book Selector Dropdown](https://github.com/bpbible/bpbible/wiki/screenshots/bpbible_book_selector_dropdown.png)
+### Book Selector
+![Book Selector](https://github.com/bpbible/bpbible/wiki/screenshots/bpbible_book_selector_dropdown.png)
 
 The drop-down book selector includes the full name of the book as well as its abbreviation. The books which are in bold are the ones which contain an entry for the current reference.
  
