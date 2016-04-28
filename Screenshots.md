@@ -81,6 +81,8 @@ By tagging them with a certain tag, you can access the relevant verses for a sub
  
 ### Search Keypad
 ![Search Keypad](https://github.com/bpbible/bpbible/wiki/screenshots/search_keypad.png)
+
+You can now use a keypad to type the words in for searching. This contains all the letters used in a book.
  
 ### Strong's Number Highlighting
 ![Strong's Number Highlighting](https://github.com/bpbible/bpbible/wiki/screenshots/strongs_number_highlighting.png)
